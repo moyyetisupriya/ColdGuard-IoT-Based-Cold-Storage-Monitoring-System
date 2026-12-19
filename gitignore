@@ -1,0 +1,18 @@
+# Keil build output
+Objects/
+Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.lst
+*.map
+*.htm
+*.dep
+*.lnp
+*.bak
+*.uvgui.*
+*.uvopt
+
+# Local secrets
+secrets.h
